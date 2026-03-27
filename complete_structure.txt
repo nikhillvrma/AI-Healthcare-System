@@ -1,0 +1,88 @@
+AI_Healthcare_System/
+│
+├── backend/
+│   │
+│   ├── main.py                      # FastAPI app entry point
+│   │
+│   ├── routes/                      # All API route files
+│   │   ├── skin.py                  # Skin disease prediction API
+│   │   ├── heart.py                 # ECG (heart) prediction API
+│   │   ├── bone.py                  # Bone fracture detection API
+│   │   ├── eye.py                   # Eye disease prediction API
+│   │   └── symptoms.py              # Symptom-based search API
+│   │
+│   ├── utils/                       # Helper & utility files
+│   │   ├── image_preprocessing.py   # Image resizing & normalization
+│   │   ├── skin_disease_info.py     # Skin disease causes & treatments
+│   │   ├── heart_info.py            # Heart advisory information
+│   │   ├── bone_info.py             # Bone advisory information
+│   │   ├── eye_info.py              # Eye advisory information
+│   │   └── symptom_data.py          # Symptom → reason → treatment mapping
+│   │
+│   ├── models/                      # Trained ML models
+│   │   ├── skin_model.h5            # Skin CNN model
+│   │   ├── heart_model.h5           # Heart ECG CNN model
+│   │   ├── bone_model.h5            # Bone fracture CNN model
+│   │   └── eye_model.h5             # Eye disease CNN model
+│   │
+│   ├── training/                    # ML training scripts
+│   │   ├── train_skin_model.py
+│   │   ├── train_heart_model.py
+│   │   ├── train_bone_model.py
+│   │   └── train_eye_model.py
+│   │
+│   └── requirements.txt             # Python dependencies
+│
+├── datasets/                        # All datasets (not uploaded to GitHub)
+│   │
+│   ├── skin_dataset/
+│   │   ├── train/
+│   │   │   ├── normal/
+│   │   │   ├── acne/
+│   │   │   └── fungal/
+│   │   └── test/
+│   │       ├── normal/
+│   │       ├── acne/
+│   │       └── fungal/
+│   │
+│   ├── heart_dataset/
+│   │   ├── train/
+│   │   │   ├── normal/
+│   │   │   └── abnormal/
+│   │   └── test/
+│   │       ├── normal/
+│   │       └── abnormal/
+│   │
+│   ├── bone_dataset/
+│   │   ├── train/
+│   │   │   ├── normal/
+│   │   │   └── fracture/
+│   │   └── test/
+│   │       ├── normal/
+│   │       └── fracture/
+│   │
+│   └── eye_dataset/
+│       ├── train/
+│       │   ├── normal/
+│       │   ├── infection/
+│       │   └── cataract/
+│       └── test/
+│           ├── normal/
+│           ├── infection/
+│           └── cataract/
+│
+├── frontend/
+│   │
+│   ├── index.html                   # Main UI page
+│   ├── style.css                    # UI styling
+│   └── script.js                    # Frontend → FastAPI communication
+│
+├── docs/
+│   │
+│   ├── project_report.docx          # Final project report
+│   ├── project_ppt.pptx             # Presentation slides
+│   └── screenshots/                # UI & result screenshots
+│
+├── README.md                        # Project overview (for GitHub)
+├── .gitignore                       # Ignore datasets & models
+└── run_instructions.txt             # How to run the project

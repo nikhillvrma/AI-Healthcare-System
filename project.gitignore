@@ -1,0 +1,18 @@
+# Virtual environment
+healthcare_env/
+venv/
+
+# Datasets
+Datasets/
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Models (if inside project)
+*.pkl
+*.h5
+*.joblib
